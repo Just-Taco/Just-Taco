@@ -1,21 +1,26 @@
 {
-  "repos": 5,
+  "repos": 6,
   "stars": 0,
-  "commits": 345,
+  "commits": 346,
   "followers": 6,
-  "loc_added": 20255,
+  "loc_added": 29515,
   "loc_deleted": 572,
-  "loc_total": 19683,
+  "loc_total": 28943,
   "languages": [
+    {
+      "name": "Rust",
+      "size": 113390,
+      "color": "#dea584"
+    },
     {
       "name": "C#",
       "size": 104137,
       "color": "#7355dd"
     },
     {
-      "name": "Rust",
-      "size": 56437,
-      "color": "#dea584"
+      "name": "JavaScript",
+      "size": 36827,
+      "color": "#f1e05a"
     },
     {
       "name": "Svelte",
@@ -33,20 +38,15 @@
       "color": "#3178c6"
     },
     {
+      "name": "HTML",
+      "size": 22892,
+      "color": "#e34c26"
+    },
+    {
       "name": "CSS",
-      "size": 14122,
+      "size": 17201,
       "color": "#663399"
-    },
-    {
-      "name": "PowerShell",
-      "size": 1379,
-      "color": "#012456"
-    },
-    {
-      "name": "JavaScript",
-      "size": 728,
-      "color": "#f1e05a"
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 }
